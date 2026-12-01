@@ -1,0 +1,21 @@
+{
+  "algorithm": "Proposed ALNS",
+  "alns": {
+    "lambda_space": 0.25,
+    "max_iterations": 5000,
+    "time_limit_seconds": 3600,
+    "destroy_fraction": 0.25,
+    "start_temperature_factor": 0.1,
+    "cooling_rate": 0.999,
+    "segment_length": 5,
+    "no_improvement_limit": 50,
+    "reaction_factor": 0.2,
+    "score_global_best": 10.0,
+    "score_improved": 5.0,
+    "score_accepted": 2.0,
+    "log_every": 1,
+    "initial_type_clusters": null
+  },
+  "paired_seeds": [2026092201, 2026092202, 2026092203, 2026092204, 2026092205, 2026092206, 2026092207, 2026092208, 2026092209, 2026092210],
+  "weight_grid": [0.01, 0.025, 0.05, 0.1, 0.25, 0.5]
+}
